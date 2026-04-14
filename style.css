@@ -1,0 +1,130 @@
+body{
+    background-color:  hsl(222, 26%, 31%);
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    display: flex;
+}
+.omgg{
+    display: flex;
+    gap: 620px;
+   justify-content: center;
+   align-items: center;
+   margin-left: 15px;
+}
+.second{
+    font-size: 80px;
+    color: white;
+}
+.om{
+    display: flex;
+    gap: 20px;
+     justify-content: center;
+   align-items: center;
+}
+h1{
+    color: white;
+    font-weight: 550;
+    font-size: 40px;
+}
+h2{
+    color: white;
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+.toggle{
+    width: 95px;
+    height: 30px;
+    border-radius: 30px;
+    background-color:hsl(223, 31%, 20%) ;
+    align-content: center;
+    
+}
+.round{
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background-color: hsl(6, 63%, 50%);
+    margin-left: 5px;
+}
+span{
+    font-size: 18px;
+    font-weight: 500;
+    color: hsl(0, 100%, 100%);
+    padding: 10px;
+}
+.omg{
+    justify-content: center;
+    align-items: center;
+}
+.second{
+   width: 900px;
+   height: 200px;
+    background-color:hsl(224, 36%, 15%) ;
+    border-radius: 20px;
+    justify-items: center;
+    align-content: center;
+}
+.num{
+    font-size: 95px;
+    color: hsl(0, 100%, 100%);
+    font-weight: 600;
+    margin-left: 460px;
+}
+.num1{
+    width: 180px;
+   height: 90px;
+   border-radius: 20px;
+   color:hsl(221, 14%, 31%) ;
+   font-size: 80px;
+   background-color: hsl(0, 0%, 90%);
+   box-shadow:  hsl(28, 16%, 65%);
+   text-align: center;
+}
+.flor1,.flor2,.flor3,.flor4{
+    display: flex;
+    gap: 30px;
+}
+.flor5{
+    display: flex;
+    gap: 60px;
+}
+#del{
+    background-color:hsl(225, 21%, 49%) ;
+    color: hsl(0, 100%, 100%);
+    font-size: 55px;
+    justify-items: center;
+    align-content: center;
+}
+.btn{
+    width: 380px;
+    height: 100px;
+    border-radius: 20px;
+    font-size: 60px;
+    color: hsl(0, 100%, 100%);
+    background-color:hsl(225, 21%, 49%) ;
+    text-align: center;
+    justify-items: center;
+    align-content: center;
+}
+.last{
+    width: 380px;
+    height: 100px;
+    border-radius: 20px;
+    font-size: 90px;
+    color: hsl(0, 100%, 100%);
+    background-color:hsl(6, 63%, 50%) ;
+    text-align: center;
+    justify-items: center;
+    align-content: center;
+    box-shadow:  hsl(6, 70%, 34%);
+}
+.board{
+    width: 900px;
+    height: 700px;
+    background-color: hsl(223, 31%, 20%);
+    border-radius: 30px;
+    justify-items: center;
+    align-content: center;
+}
